@@ -34,7 +34,7 @@ const CONFIG = {
         "image/anh7.jpg",
         "image/anh8.jpg",
         "image/anh1.jpg",
-        "image/anh10.jpg"
+        "image/anh16.jpg"
     ],
 
     // 5. Nội dung bức thư gửi người ấy (có thể xuống dòng tự nhiên):
